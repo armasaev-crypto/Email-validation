@@ -89,5 +89,10 @@ namespace Email_validation
         {
 
         }
+
+        private void AboutForm_Click(object sender, EventArgs e)
+        {
+            new AboutForm().ShowDialog();
+        }
     }
 }
