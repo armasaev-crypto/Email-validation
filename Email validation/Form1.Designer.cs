@@ -32,6 +32,7 @@
             this.buttonCheckEmail = new System.Windows.Forms.Button();
             this.textBoxResult = new System.Windows.Forms.TextBox();
             this.buttonCheckDomain = new System.Windows.Forms.Button();
+            this.AboutForm = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // textBoxEmail
@@ -73,15 +74,28 @@
             this.buttonCheckDomain.UseVisualStyleBackColor = true;
             this.buttonCheckDomain.Click += new System.EventHandler(this.buttonCheckDomain_Click);
             // 
+            // AboutForm
+            // 
+            this.AboutForm.Location = new System.Drawing.Point(80, 235);
+            this.AboutForm.Name = "AboutForm";
+            this.AboutForm.Size = new System.Drawing.Size(127, 23);
+            this.AboutForm.TabIndex = 5;
+            this.AboutForm.Text = "О программе";
+            this.AboutForm.UseVisualStyleBackColor = true;
+            this.AboutForm.Click += new System.EventHandler(this.AboutForm_Click);
+            // 
             // Form1
             // 
+            this.AllowDrop = true;
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(297, 244);
+            this.ClientSize = new System.Drawing.Size(297, 267);
+            this.Controls.Add(this.AboutForm);
             this.Controls.Add(this.buttonCheckDomain);
             this.Controls.Add(this.textBoxResult);
             this.Controls.Add(this.buttonCheckEmail);
             this.Controls.Add(this.textBoxEmail);
+            this.MaximizeBox = false;
             this.Name = "Form1";
             this.Text = "Checker";
             this.ResumeLayout(false);
@@ -95,6 +109,7 @@
         private System.Windows.Forms.Button buttonCheckEmail;
         private System.Windows.Forms.TextBox textBoxResult;
         private System.Windows.Forms.Button buttonCheckDomain;
+        private System.Windows.Forms.Button AboutForm;
     }
 }
 
